@@ -1,0 +1,8 @@
+Configuration,Recall@1,Recall@5,Recall@10,MRR,nDCG@10,Latence (ms/req)
+1. BM25 (Base),0.62,0.76,0.83,0.6933,0.7199,1.0893
+2. Dense (Pré-entraîné),0.84,0.97,0.99,0.8975,0.9197,10.4151
+3. Hybride RRF (Base),0.77,0.95,0.98,0.8459,0.8777,14.7008
+4. Hybride + Cross-Encoder,0.9,0.97,0.98,0.9302,0.9415,195.9053
+5. Dense (Fine-tuné),0.88,0.97,1.0,0.9224,0.9413,11.2515
+6. Hybride RRF (Fine-tuné),0.77,0.96,0.96,0.8508,0.8763,12.0306
+7. Hybride FT + Cross-Encoder,0.9,0.97,0.98,0.9302,0.9415,35.1211

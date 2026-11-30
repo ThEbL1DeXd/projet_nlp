@@ -1,0 +1,19 @@
+# Environnements virtuels & caches Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Fichiers temporaires et modèles intermédiaires
+outputs/*_tmp/
+*.tmp
+.env
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db

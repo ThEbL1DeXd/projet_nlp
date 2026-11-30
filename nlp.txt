@@ -1,0 +1,19 @@
+Bonjour à toutes et à tous,
+Vous trouverez en pièce jointe le cahier des charges détaillant les 14 propositions de sujets pour le contrôle sous forme de projet de Traitement Automatique du Langage Naturel (TALN).
+Voici les consignes d'organisation et les modalités d'évaluation à retenir :
+1. Constitution des groupes et choix du suje Le projet est à réaliser en monôme ou en binôme. Les trinômes ne seront acceptés qu'à titre exceptionnel (cas particuliers justifiés).Chaque groupe doit sélectionner un sujet parmi les 14 propositions du document
+2. Livrables attendus Chaque groupe devra traiter son sujet de bout en bout et remettre deux livrables :Un notebook Python (Google Colab ou Jupyter) entièrement exécuté de haut en bas sans erreur, avec toutes les sorties visibles.Un article de 7 pages maximum présentant l'ensemble de la démarche (problématique, état de l'art, données, méthode, expériences, résultats, analyse des erreurs, limites, aspects éthiques et références).
+3. Modalités d'évaluation (sur 20 points) L'évaluation se déroulera selon le même format que l'année précédente: Notebook (7 points) : Exécution sans erreur, reproductibilité, réalisation de la base de référence, du modèle avancé et du volet avancé.
+Article (7 points) : Clarté de la structure, rigueur des expériences, analyse des erreurs, limites et aspects éthiques.
+Questions orales pendant l'évaluation (6 points) : Chaque groupe répondra à des questions ciblées visant à vérifier la réelle compréhension du sujet, des choix méthodologiques, du code et de l'interprétation des résultats.
+Une foi s votre projet finalisé, un seul membre par groupe devra déposer l'ensemble des livrables via le formulaire suivant avant le 01/12/2026 :
+
+https://docs.google.com/forms/d/e/1FAIpQLSeo2AmLfXJO7HM3nF9yL6ie71rRq9kXl2Q7mkQQkjxTrT32IA/viewform?usp=publish-editor
+
+Je reste à votre disposition pour toute question concernant les sujets.
+Cordialement,
+
+__________________________________________
+
+Pr. BARBARA Idriss
+Intelligence Artificielle & Science des Données

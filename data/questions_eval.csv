@@ -1,0 +1,101 @@
+question_id,question,relevant_passage_id,domain,topic,passage_author,question_author,cross_authored
+Q001,How much class can I miss before being banned from the first exam sitting?,P001,academic_regulations,Attendance Policy,Membre_A,Membre_B,True
+Q002,"If I get sick on lab day, how quickly do I have to turn in a doctor's note?",P002,academic_regulations,Medical Justification,Membre_B,Membre_A,True
+Q003,What happens if a student shows up twenty minutes late to a final test without an ID?,P003,academic_regulations,Exam Identity Check,Membre_A,Membre_B,True
+Q004,Are connected watches or phones allowed on the desk during written tests?,P004,academic_regulations,Electronic Devices in Exams,Membre_B,Membre_A,True
+Q005,When does a student qualify for the July second-chance exams after failing a course?,P005,academic_regulations,Retake Session Eligibility,Membre_A,Membre_A,False
+Q006,What minimum unit score is needed so a semester average of ten passes overall?,P006,academic_regulations,Grade Compensation Rule,Membre_B,Membre_A,True
+Q007,What disciplinary action follows copying someone else's report or code without credit?,P007,academic_regulations,Plagiarism Sanctions,Membre_A,Membre_B,True
+Q008,Can a teammate who barely worked still lose points individually in a group project?,P008,academic_regulations,Group Project Contribution,Membre_B,Membre_A,True
+Q009,How many weeks must the mandatory senior-year company placement last?,P009,academic_regulations,Internship Duration,Membre_A,Membre_B,True
+Q010,Why must the three-party contract be signed before starting work at a company?,P010,academic_regulations,Internship Agreement,Membre_B,Membre_A,True
+Q011,How are thesis defenses handled when an employer forbids sharing proprietary data?,P011,academic_regulations,Confidentiality Clause,Membre_A,Membre_B,True
+Q012,What is the expected page range and submission deadline for the graduation manuscript?,P012,academic_regulations,Thesis Formatting,Membre_B,Membre_A,True
+Q013,Who sits on the evaluation panel during a student's final thesis presentation?,P013,academic_regulations,Jury Composition,Membre_A,Membre_B,True
+Q014,How many books can be checked out at once and for how long?,P014,academic_regulations,Library Borrowing Limits,Membre_B,Membre_B,False
+Q015,What penalty applies when library textbooks are handed back after the deadline?,P015,academic_regulations,Late Library Return,Membre_A,Membre_B,True
+Q016,Is bringing coffee or water bottles near computer workstations permitted?,P016,academic_regulations,Lab Safety Rules,Membre_B,Membre_A,True
+Q017,How long can a single training job stay running on the shared GPU cluster?,P017,academic_regulations,Server Access Quota,Membre_A,Membre_A,False
+Q018,When are the three installment dates if tuition is not paid all at once?,P018,academic_regulations,Tuition Payment Schedule,Membre_B,Membre_A,True
+Q019,How many working days does it take to get an official certified grade sheet?,P019,academic_regulations,Transcript Requests,Membre_A,Membre_B,True
+Q020,How soon must a student complain if they spot a grading addition mistake?,P020,academic_regulations,Grade Appeal Window,Membre_B,Membre_A,True
+Q021,What GPA and language level are required to spend a term at a partner university abroad?,P022,academic_regulations,Exchange Program Eligibility,Membre_B,Membre_A,True
+Q022,Do merit tuition grants still renew if a student has to take a summer retake?,P023,academic_regulations,Scholarship Renewal,Membre_A,Membre_B,True
+Q023,How many marks per day are deducted for turning in lab reports past the due date?,P042,academic_regulations,Project Delay Penalties,Membre_B,Membre_A,True
+Q024,What happens to a midterm's weight when a student has a valid medical absence?,P028,academic_regulations,Missed Midterm Policy,Membre_B,Membre_B,False
+Q025,How long does the graduation talk last before jury questions begin?,P045,academic_regulations,Oral Defense Timing,Membre_A,Membre_B,True
+Q026,Which English proficiency level must every engineering student prove before graduating?,P075,academic_regulations,Language Certification,Membre_A,Membre_B,True
+Q027,Can a student building their own startup replace the final internship with it?,P076,academic_regulations,Entrepreneurship Track,Membre_B,Membre_A,True
+Q028,May a student film or record a lecture without asking the professor first?,P090,academic_regulations,Classroom Recording Consent,Membre_B,Membre_A,True
+Q029,What rules govern protecting participant names in student-collected surveys?,P031,academic_regulations,Data Privacy in Student Work,Membre_A,Membre_B,True
+Q030,What cohort rank earns a formal commendation letter from the Dean?,P098,academic_regulations,Dean's List Recognition,Membre_B,Membre_B,False
+Q031,How does the school portal check submitted code and essays for copied material?,P055,academic_regulations,Anti-Cheating Software,Membre_A,Membre_B,True
+Q032,Can a student pause their studies for one year due to family issues without losing credits?,P083,academic_regulations,Academic Leave of Absence,Membre_A,Membre_B,True
+Q033,How much RAM is recommended for students buying a computer for AI coursework?,P071,academic_regulations,Laptop Minimum Specs,Membre_A,Membre_A,False
+Q034,Are e-cigarettes allowed right outside lecture hall doorways?,P085,academic_regulations,Smoking Prohibition,Membre_A,Membre_B,True
+Q035,How do modern NLP pipelines break unknown words into smaller pieces without huge vocabularies?,P106,nlp_ml_courses,Tokenization Basics,Membre_B,Membre_A,True
+Q036,What distinguishes simple suffix chopping from dictionary-based base word normalization?,P109,nlp_ml_courses,Stemming vs Lemmatization,Membre_A,Membre_B,True
+Q037,How does Okapi BM25 prevent very long documents or repeated terms from dominating search scores?,P112,nlp_ml_courses,BM25 Ranking Formula,Membre_B,Membre_B,False
+Q038,Which data structure lets keyword engines jump straight from a word to matching documents?,P113,nlp_ml_courses,Inverted Index Structure,Membre_A,Membre_B,True
+Q039,Why does normalizing embedding lengths make dot product identical to angular similarity?,P115,nlp_ml_courses,Cosine Similarity,Membre_A,Membre_B,True
+Q040,How do specialized memory cells avoid forgetting early context in long text sequences?,P118,nlp_ml_courses,LSTM Gates,Membre_B,Membre_A,True
+Q041,Why are attention dot products divided by the square root of dk before softmax?,P120,nlp_ml_courses,Scaled Dot-Product Attention,Membre_B,Membre_B,False
+Q042,"Since self-attention ignores token order, how do Transformers know which word comes first?",P122,nlp_ml_courses,Positional Encoding,Membre_B,Membre_A,True
+Q043,How is BERT pre-trained using hidden words inside bidirectional sentences?,P124,nlp_ml_courses,Masked Language Modeling,Membre_B,Membre_B,False
+Q044,Why was Siamese pooling introduced instead of feeding two sentences jointly through BERT?,P126,nlp_ml_courses,Sentence-BERT Architecture,Membre_B,Membre_A,True
+Q045,Should we take the CLS vector or average non-padding tokens when representing a sentence?,P127,nlp_ml_courses,Mean Pooling Embeddings,Membre_A,Membre_B,True
+Q046,Which neural search setup precomputes passage vectors offline for millisecond query lookup?,P128,nlp_ml_courses,Bi-Encoder Retrieval,Membre_B,Membre_A,True
+Q047,Why is full token-to-token attention between question and document slower yet more accurate?,P129,nlp_ml_courses,Cross-Encoder Reranking,Membre_A,Membre_B,True
+Q048,When do exact lexical matchers outperform semantic vectors and why fuse both?,P130,nlp_ml_courses,Why Hybrid Search Matters,Membre_B,Membre_A,True
+Q049,How does RRF combine two incompatible ranking scales without tuning score weights?,P131,nlp_ml_courses,Reciprocal Rank Fusion,Membre_A,Membre_A,False
+Q050,Which library builds IndexFlatIP and HNSW graphs for fast nearest-neighbor vector search?,P132,nlp_ml_courses,FAISS Vector Indexing,Membre_B,Membre_B,False
+Q051,How does InfoNCE pull matching questions and passages together while pushing unrelated ones apart?,P133,nlp_ml_courses,Contrastive Learning InfoNCE,Membre_A,Membre_A,False
+Q052,How does MultipleNegativesRankingLoss get negative examples without sampling extra pairs?,P134,nlp_ml_courses,In-Batch Negatives,Membre_B,Membre_A,True
+Q053,Which tricky non-relevant passages help contrastive training learn fine distinctions?,P135,nlp_ml_courses,Hard Negative Mining,Membre_A,Membre_B,True
+Q054,Which metric checks whether at least one right document appears anywhere in the top K hits?,P136,nlp_ml_courses,Recall at K Metric,Membre_B,Membre_A,True
+Q055,How do we score a search engine when only the rank of the very first correct answer matters?,P137,nlp_ml_courses,Mean Reciprocal Rank,Membre_A,Membre_B,True
+Q056,Why does nDCG apply logarithmic discounting to answers positioned further down the list?,P138,nlp_ml_courses,nDCG at 10 Metric,Membre_B,Membre_B,False
+Q057,Which paired non-parametric test checks whether metric gains across queries are not just luck?,P139,nlp_ml_courses,Statistical Significance in IR,Membre_A,Membre_B,True
+Q058,Why do researchers remove one module at a time and re-evaluate on the same benchmark?,P140,nlp_ml_courses,Ablation Study Purpose,Membre_B,Membre_A,True
+Q059,Which penalty pushes neural network weights toward exact zero versus keeping them uniformly small?,P142,nlp_ml_courses,Regularization L1 and L2,Membre_B,Membre_A,True
+Q060,How does randomly zeroing neuron activations during training reduce co-adaptation?,P143,nlp_ml_courses,Dropout Technique,Membre_A,Membre_B,True
+Q061,Why is decoupled weight decay preferred over standard Adam when fine-tuning Transformers?,P144,nlp_ml_courses,AdamW Optimizer,Membre_B,Membre_B,False
+Q062,What error causes inflated offline accuracy when test statistics seep into training?,P151,nlp_ml_courses,Data Leakage Prevention,Membre_A,Membre_B,True
+Q063,How can a chatbot ground its replies in retrieved documents so it hallucinates less?,P152,nlp_ml_courses,Retrieval-Augmented Generation,Membre_B,Membre_A,True
+Q064,Why do search systems rerank only the top twenty candidates instead of the whole database?,P178,nlp_ml_courses,Latency vs Accuracy Tradeoff,Membre_B,Membre_A,True
+Q065,How can a bi-encoder adapt to specialized jargon when no human training questions exist?,P179,nlp_ml_courses,Synthetic Query Generation,Membre_A,Membre_B,True
+Q066,Why do sentence vector models sometimes rank contradictory statements with 'not' too high?,P201,nlp_ml_courses,Negation Blindness,Membre_A,Membre_B,True
+Q067,How are compact student models like TinyBERT trained to imitate larger Transformers?,P170,nlp_ml_courses,Knowledge Distillation,Membre_B,Membre_B,False
+Q068,Why should test queries be drafted by someone who did not write the source paragraphs?,P204,nlp_ml_courses,Evaluation Set Independence,Membre_B,Membre_A,True
+Q069,How do developers keep library versions for one Python repo separate from others?,P216,python_data_docs,Virtual Environments venv,Membre_B,Membre_A,True
+Q070,Which pip command exports all installed packages so collaborators can mirror the setup?,P217,python_data_docs,Pip Requirements File,Membre_A,Membre_A,False
+Q071,How do you count empty cells and replace NaNs inside a pandas table?,P219,python_data_docs,Handling Missing Values,Membre_A,Membre_B,True
+Q072,How do you compute summary statistics per category inside a DataFrame?,P220,python_data_docs,Pandas GroupBy Aggregation,Membre_B,Membre_A,True
+Q073,How can NumPy add a 1D vector to every row of a matrix without writing a loop?,P222,python_data_docs,NumPy Broadcasting,Membre_B,Membre_A,True
+Q074,How do you chain preprocessing and model fitting so validation data never leaks into scalers?,P225,python_data_docs,Scikit-Learn Pipeline,Membre_A,Membre_B,True
+Q075,Which two calls turn off dropout and gradient tracking during neural network inference?,P229,python_data_docs,PyTorch Evaluation Mode,Membre_A,Membre_B,True
+Q076,Why should you store state_dict rather than pickling an entire model object?,P230,python_data_docs,Saving PyTorch Weights,Membre_B,Membre_B,False
+Q077,How do you stop accented French letters from breaking when loading CSV spreadsheets on Windows?,P233,python_data_docs,CSV Encoding UTF-8,Membre_A,Membre_B,True
+Q078,Which standard Python module builds cross-platform folder paths using slashes cleanly?,P237,python_data_docs,Pathlib File Paths,Membre_A,Membre_B,True
+Q079,Why is opening files inside a with block safer against resource leaks if errors occur?,P238,python_data_docs,Context Managers with,Membre_B,Membre_A,True
+Q080,How does pytest automatically discover test functions and show failing assertion values?,P241,python_data_docs,Pytest Unit Testing,Membre_A,Membre_A,False
+Q081,How can a developer test risky code changes without touching the stable main branch?,P242,python_data_docs,Git Branching Workflow,Membre_B,Membre_A,True
+Q082,How do you stop virtualenvs and huge model weights from being tracked by Git?,P243,python_data_docs,Git Ignore Configuration,Membre_A,Membre_B,True
+Q083,"What tool bundles code, Python, and OS dependencies into one portable image?",P245,python_data_docs,Docker Container Basics,Membre_A,Membre_B,True
+Q084,Which Python web framework validates JSON payloads with Pydantic and auto-builds Swagger docs?,P247,python_data_docs,FastAPI Endpoint Definition,Membre_A,Membre_A,False
+Q085,How do relational databases avoid scanning every row during frequent WHERE lookups?,P250,python_data_docs,SQL Database Indexes,Membre_B,Membre_A,True
+Q086,Which built-in decorator memorizes repeated pure function calls in memory automatically?,P255,python_data_docs,Functools LRU Cache,Membre_A,Membre_B,True
+Q087,How can a Python function stream huge files line by line without exhausting RAM?,P256,python_data_docs,Generators and Yield,Membre_B,Membre_A,True
+Q088,Which SciPy function checks paired difference significance without assuming normality?,P269,python_data_docs,SciPy Wilcoxon Test,Membre_A,Membre_A,False
+Q089,How do you get exact cosine similarity using FAISS inner-product search?,P271,python_data_docs,Faiss IndexFlatIP,Membre_A,Membre_B,True
+Q090,Which Python package computes BM25Okapi scores from tokenized lists of words?,P273,python_data_docs,Rank-BM25 Library Usage,Membre_A,Membre_A,False
+Q091,How do you obtain unit-length float vectors directly from SentenceTransformer.encode?,P274,python_data_docs,SentenceTransformer Encode,Membre_B,Membre_B,False
+Q092,What input format does CrossEncoder.predict expect when scoring candidate passages?,P275,python_data_docs,CrossEncoder Predict,Membre_A,Membre_A,False
+Q093,"Which seeds must be set together so PyTorch, NumPy, and Python give identical runs?",P277,python_data_docs,PyTorch Reproducibility Flags,Membre_A,Membre_B,True
+Q094,How do you export sharp Matplotlib plots without cutting off axis titles?,P302,python_data_docs,Saving Figures High DPI,Membre_B,Membre_A,True
+Q095,Why is loading untrusted pickle files dangerous compared to JSON or Parquet?,P284,python_data_docs,Pickle Security Warning,Membre_B,Membre_A,True
+Q096,Why do Windows scripts need a main guard when spawning parallel DataLoader workers?,P287,python_data_docs,Multiprocessing on Windows,Membre_A,Membre_B,True
+Q097,How do you check in NumPy that every embedding row genuinely has length one?,P290,python_data_docs,Unit Norm Verification,Membre_B,Membre_A,True
+Q098,How do you fetch the indices of the K biggest scores in NumPy without sorting ascendingly?,P292,python_data_docs,Top-K Argsort Trick,Membre_B,Membre_B,False
+Q099,What DataLoader argument stops Windows Jupyter kernels from printing worker shutdown errors?,P313,python_data_docs,Clean Shutdown of Workers,Membre_A,Membre_B,True
+Q100,Which command runs every Jupyter cell automatically from a clean kernel to check for errors?,P319,python_data_docs,Notebook Clean Execution,Membre_A,Membre_B,True

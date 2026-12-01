@@ -1,0 +1,11 @@
+Système A,Système B,Métrique,Moyenne A,Moyenne B,p-value,Significatif (p<0.05)
+2. Dense (Pré-entraîné),4. Hybride + Cross-Encoder,MRR,0.8975,0.9302,0.1532,False
+2. Dense (Pré-entraîné),4. Hybride + Cross-Encoder,nDCG@10,0.9197,0.9415,0.3664,False
+3. Hybride RRF (Base),4. Hybride + Cross-Encoder,MRR,0.8459,0.9302,0.0036,True
+3. Hybride RRF (Base),4. Hybride + Cross-Encoder,nDCG@10,0.8777,0.9415,0.003,True
+2. Dense (Pré-entraîné),5. Dense (Fine-tuné),MRR,0.8975,0.9224,0.1153,False
+2. Dense (Pré-entraîné),5. Dense (Fine-tuné),nDCG@10,0.9197,0.9413,0.0864,False
+3. Hybride RRF (Base),6. Hybride RRF (Fine-tuné),MRR,0.8459,0.8508,0.6677,False
+3. Hybride RRF (Base),6. Hybride RRF (Fine-tuné),nDCG@10,0.8777,0.8763,0.9436,False
+2. Dense (Pré-entraîné),7. Hybride FT + Cross-Encoder,MRR,0.8975,0.9302,0.1532,False
+2. Dense (Pré-entraîné),7. Hybride FT + Cross-Encoder,nDCG@10,0.9197,0.9415,0.3664,False
